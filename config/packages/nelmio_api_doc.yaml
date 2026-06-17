@@ -1,0 +1,10 @@
+nelmio_api_doc:
+    documentation:
+        info:
+            title: Books API
+            description: API REST para buscar libros y consultar el detalle de un libro usando Gutendex.
+            version: 1.0.0
+    areas:
+        default:
+            path_patterns:
+                - ^/api/books
